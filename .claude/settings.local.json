@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile excel_ppt_filler.py)",
+      "Bash(ls -la d:/AI-code/ppt-fill/*.py d:/AI-code/ppt-fill/*.txt d:/AI-code/ppt-fill/*.bat)"
+    ]
+  }
+}
